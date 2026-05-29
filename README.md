@@ -37,3 +37,5 @@ make clean
 Assembly forces you to think about DATA FLOW — what data is where, when it moves, how it transforms. This IS the conservation question: what is preserved as data flows through transformations?
 
 At the transistor level, every instruction counts. No compiler to optimize for you. You ARE the optimizer.
+
+Part of the [SuperInstance OpenConstruct](https://github.com/SuperInstance/OpenConstruct) ecosystem.
