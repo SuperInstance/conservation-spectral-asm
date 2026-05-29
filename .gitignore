@@ -1,1 +1,3 @@
-*.o\ntest_conservation
+*.o
+test_conservation
+.gitignore
